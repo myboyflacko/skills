@@ -1,0 +1,4 @@
+interface:
+  display_name: "Second Brain Setup"
+  short_description: "Create or verify a personal Markdown brain"
+  default_prompt: "Use $second-brain-setup to create or verify a personal brain in the directory I specify."

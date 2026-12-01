@@ -1,0 +1,4 @@
+interface:
+  display_name: "LLM Wiki"
+  short_description: "Read and maintain project wiki context"
+  default_prompt: "Use $llm-wiki to read the project wiki before answering this request."

@@ -1,0 +1,17 @@
+# {{PROJECT_NAME}}
+
+{{PROJECT_PURPOSE}}
+
+## Development
+
+This project uses TypeScript, Node.js {{NODE_VERSION}}, npm, ESLint, Prettier, and Vitest.
+Activate the Node.js version in `.nvmrc`, then install dependencies with `npm ci`.
+
+- `npm run typecheck` checks types in source, tests, and the Vitest configuration.
+- `npm run lint` checks code; `npm run format` formats files.
+- `npm test -- tests/example.test.ts` runs a specific test file.
+- `npm run build` compiles source into `dist/`.
+
+`tests/` starts empty. Add behavior tests before running them; `npm test` fails when no tests exist.
+
+{{PROJECT_TYPE_GUIDANCE}}

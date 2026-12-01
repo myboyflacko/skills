@@ -1,0 +1,4 @@
+interface:
+  display_name: "Second Brain"
+  short_description: "Read and maintain your personal Markdown brain"
+  default_prompt: "Use $second-brain with the brain directory I specify to read the personal context relevant to this request."

@@ -1,0 +1,15 @@
+---
+title: Project Goal
+created: {{DATE}}
+updated: {{DATE}}
+tags: [project]
+sources: []
+---
+
+# Project Goal
+
+{{GOAL}}
+
+## Decision Guidance
+
+Use this goal to guide planning and implementation. Make material deviations explicit. Current requester instructions remain authoritative when they conflict with this direction.

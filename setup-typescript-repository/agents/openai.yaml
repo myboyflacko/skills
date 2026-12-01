@@ -1,0 +1,4 @@
+interface:
+  display_name: "Setup TypeScript Repository"
+  short_description: "Bootstrap an empty or config-only TypeScript repository"
+  default_prompt: "Use $setup-typescript-repository to interview me and bootstrap this empty or agent-config-only repository as a complete agentic TypeScript project."

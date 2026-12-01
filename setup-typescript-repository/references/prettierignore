@@ -1,0 +1,10 @@
+node_modules/
+dist/
+coverage/
+.vitest/
+*.tgz
+package-lock.json
+wiki/
+.agents/
+.claude/
+.codex/

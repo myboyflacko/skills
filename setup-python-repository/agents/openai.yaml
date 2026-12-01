@@ -1,0 +1,4 @@
+interface:
+  display_name: "Setup Python Repository"
+  short_description: "Bootstrap an empty or config-only Python repository"
+  default_prompt: "Use $setup-python-repository to interview me and bootstrap this empty or agent-config-only repository as a complete agentic Python project."

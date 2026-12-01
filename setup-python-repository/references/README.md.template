@@ -1,0 +1,7 @@
+# {{PROJECT_NAME}}
+
+{{PROJECT_PURPOSE}}
+
+## Development
+
+This project uses Python {{PYTHON_VERSION}}, `uv`, Ruff, and pytest.

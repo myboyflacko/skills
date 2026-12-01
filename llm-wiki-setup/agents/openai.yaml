@@ -1,0 +1,4 @@
+interface:
+  display_name: "LLM Wiki Setup"
+  short_description: "Create a repository-local project wiki"
+  default_prompt: "Use $llm-wiki-setup to create a project wiki in the current repository."
