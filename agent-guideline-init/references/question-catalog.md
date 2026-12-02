@@ -7,7 +7,19 @@ Beginne mit der Idee. Kläre zuerst den wichtigsten Ablauf und entscheide dann, 
 - Was ist die Idee in ein bis drei Sätzen?
 - Wer soll das Ergebnis nutzen und welches Problem löst es?
 - Was ist der wichtigste Ablauf vom Auslöser bis zum Ergebnis?
-- Woran erkennen wir, dass die erste Version ihren Zweck erfüllt? Was liegt außerhalb ihres Umfangs?
+- Was liegt außerhalb des Umfangs der ersten Version?
+
+### Erfolgskriterien
+
+- Welchen konkreten Ablauf muss die Zielgruppe vom Start bis zum Ergebnis schaffen?
+- Welches beobachtbare Ergebnis zeigt, dass dieser Ablauf gelungen ist?
+- Unter welchen Bedingungen soll das gelten? Gibt es einen relevanten Fehlerfall, der ebenfalls überprüfbar sein muss?
+- Gibt es eine messbare Anforderung, etwa an Zeit oder Ressourcen? Halte Zielwert und Messbedingungen fest, sobald sie bestätigt sind.
+- Wie prüfen wir das Ergebnis, etwa mit einem manuellen Szenario, einem reproduzierbaren Test oder einer Messung?
+
+Formuliere wenige überprüfbare Kriterien für die erste Version. Verwende pro Kriterium das Muster **Ausgangslage → Aktion → erwartetes Ergebnis → Prüfung**. Halte bestätigte Kriterien in `goal.md` fest. Markiere fehlende Zielwerte oder Prüfbedingungen als offen und prüfe sie am Ende des Interviews erneut.
+
+Beispiel für einen Datei-Editor: **Eine vorhandene Textdatei im Projekt öffnen → Text ändern und speichern → beim erneuten Öffnen steht die Änderung in derselben Datei → den Ablauf mit einer Testdatei nachvollziehen.**
 
 ## 2. Schnittstelle
 
