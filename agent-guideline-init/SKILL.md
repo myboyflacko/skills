@@ -9,10 +9,11 @@ Inspect the target repository's instructions, README, index, root guideline file
 
 ## Interview before writing
 
-1. Confirm the project name and one-line purpose. Ask what outcome the project should achieve, how success will be recognized, what is in or out of scope, and which questions remain open. Summarize the result for confirmation.
-2. Use that goal to ask about architecture and stack. Discuss relevant options such as domain-driven design or event-driven architecture alongside simpler options, and ask about languages, runtime, dependencies, and engineering practices as needed. For each proposal, explain the reason, alternatives and consequences. Obtain explicit confirmation before recording it as a decision. Leave deferred decisions as open questions.
-3. Ask which Gitflow to use. Offer classic Gitflow by default: `develop` is the integration branch and base for ordinary work, and `main` is the release branch. Use the existing repo policy as evidence. If `develop` is missing, ask whether to create it from `main` or to use another basis before relying on it; never create or change branches merely because the scaffold describes them.
-4. Identify project-specific terms with confirmed meanings. Ask about ambiguous terms only when needed. If a proposed decision conflicts with an accepted ADR, ask whether to retain or supersede it. Summarize the planned files and decisions before writing.
+Use the [question catalog](references/question-catalog.md) as the interview template. Start with the idea, confirm the project name and one-line purpose, then let the goal and primary workflow determine later questions. Use relevant questions in dependency order and ask follow-ups only where they affect the project.
+
+Obtain explicit confirmation for each ADR decision, including alternatives and consequences. Leave deferred decisions as open questions. If a proposal conflicts with an accepted ADR, ask whether to retain or supersede it.
+
+For Gitflow, use the existing repo policy as evidence. If the selected base branch is missing, clarify how it should be established before relying on it. Branch creation is a separate action from documenting the workflow. Summarize the planned files and decisions before writing.
 
 ## Write in the project root
 
