@@ -9,11 +9,17 @@ Inspect the target repository's instructions, README, index, root guideline file
 
 ## Interview before writing
 
-Use the [question catalog](references/question-catalog.md) as the interview template. Start with the idea, confirm the project name and one-line purpose, then let the goal and primary workflow determine later questions. Use relevant questions in dependency order and ask follow-ups only where they affect the project.
+Use the [question catalog](references/question-catalog.md) to select topics. Map the interview as a decision tree. Start with the idea, confirm the project name and one-line purpose, then use the goal and primary workflow to identify which decisions depend on each other. Resolve factual questions from the repository where possible and ask the requester to make project decisions.
+
+In each round, ask all relevant questions whose prerequisites are settled. Give each question a number, a short title, and a recommended answer where a decision is needed. Phrase decision questions so that “yes” accepts the recommendation. Wait for the answers, then revisit the tree to see which questions they unlock. If one question depends on an answer from the current round, ask it in a later round.
+
+When the interface supports interactive questions, present decisions with clear options as selectable answers. Put the recommended option first and allow a custom answer where supported. Use numbered text questions for open-ended prompts and when interactive controls are unavailable. Keep each question's recommendation and relevant trade-offs visible in either format.
 
 Obtain explicit confirmation for each ADR decision, including alternatives and consequences. Leave deferred decisions as open questions. If a proposal conflicts with an accepted ADR, ask whether to retain or supersede it.
 
-For Gitflow, use the existing repo policy as evidence. If the selected base branch is missing, clarify how it should be established before relying on it. Branch creation is a separate action from documenting the workflow. Summarize the planned files and decisions before writing.
+For Gitflow, use the existing repo policy as evidence. If the selected base branch is missing, clarify how it should be established before relying on it. Branch creation is a separate action from documenting the workflow.
+
+When all relevant decisions are confirmed or explicitly deferred, summarize the decisions, open questions, and planned files. Ask the requester to confirm the summary before writing.
 
 ## Write in the project root
 
