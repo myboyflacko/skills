@@ -22,6 +22,7 @@ Apply these rules whenever the task concerns the listed topics, including equiva
 ## Working Standards
 
 - Derive task-specific standards from `goal.md` and applicable accepted ADRs, including architecture, stack, and verification practices.
+- Mirror the source directory structure in the test directories. For example, tests for `src/files/save.ts` belong under `tests/files/` when the project uses separate `src/` and `tests/` roots.
 - Change only what directly belongs to the task. Run the smallest safe, relevant verification, along with checks required by the project.
 - Keep output short and limited to relevant results.
 
