@@ -13,9 +13,11 @@ When an entry point, top-level domain, or its responsibility changes, update `IN
 
 Code and configuration are authoritative for current behavior.
 
-- `goal.md` defines the overarching project goal, success criteria, and boundaries. Read it when planning or implementing. Make material deviations explicit.
-- `adr/` records decisions derived from the project goal. Read and follow applicable accepted ADRs. Resolve a conflict or change of direction with the requester and record any confirmed superseding decision in a new ADR.
-- `glossary.md` defines common project-specific terms. Use these terms consistently in code and documentation.
+Apply these rules whenever the task concerns the listed topics, including equivalent wording.
+
+- **Goal · scope · success criteria** — Read `goal.md` before planning or implementing. Flag material deviations. Update `goal.md` in the same change when the requester confirms a change to the goal, its boundaries, or its success criteria.
+- **Architecture · stack · design decision** — Follow applicable accepted ADRs in `adr/`. Ask the requester to resolve conflicts. Record each confirmed decision in a new numbered ADR linked to `goal.md`. When replacing a decision, mark the old ADR as superseded and link both records.
+- **Domain term · definition · rename** — Use `glossary.md` for project terminology. Add confirmed new terms or update changed definitions in the same change. Preserve aliases that remain in use.
 
 ## Working Standards
 
