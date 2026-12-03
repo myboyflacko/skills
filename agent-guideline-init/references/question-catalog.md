@@ -1,6 +1,6 @@
 # Projektinterview
 
-Beginne mit der Idee. Kläre zuerst den wichtigsten Ablauf und entscheide dann, welche Fragen zu Schnittstellen, Technik und Betrieb relevant sind. Kläre nur Fragen, deren Voraussetzungen bekannt sind. Nutze belegte Antworten aus dem Repository und frage bei Widersprüchen oder fehlenden Entscheidungen nach. Halte pro Abschnitt fest, was bestätigt, offen oder für das Projekt nicht relevant ist.
+Beginne mit der Idee. Kläre zuerst den wichtigsten Ablauf und entscheide dann, welche Fragen zu Schnittstellen, Technik und Betrieb relevant sind. Kläre nur Fragen, deren Voraussetzungen bekannt sind. Nutze belegte Antworten aus dem Repository und frage bei fehlenden Entscheidungen oder ungelösten Widersprüchen nach, die das Ergebnis wesentlich verändern. Halte pro Abschnitt fest, was bestätigt, offen oder für das Projekt nicht relevant ist.
 
 ## 1. Idee und Ziel
 
@@ -17,7 +17,7 @@ Beginne mit der Idee. Kläre zuerst den wichtigsten Ablauf und entscheide dann, 
 - Gibt es eine messbare Anforderung, etwa an Zeit oder Ressourcen? Halte Zielwert und Messbedingungen fest, sobald sie bestätigt sind.
 - Wie prüfen wir das Ergebnis, etwa mit einem manuellen Szenario, einem reproduzierbaren Test oder einer Messung?
 
-Formuliere wenige überprüfbare Kriterien für die erste Version. Verwende pro Kriterium das Muster **Ausgangslage → Aktion → erwartetes Ergebnis → Prüfung**. Halte bestätigte Kriterien in `goal.md` fest. Markiere fehlende Zielwerte oder Prüfbedingungen als offen und prüfe sie am Ende des Interviews erneut.
+Formuliere wenige überprüfbare Kriterien für die erste Version. Verwende pro Kriterium das Muster **Ausgangslage → Aktion → erwartetes Ergebnis → Prüfung**. Halte bestätigte Kriterien in der vorhandenen Zieldokumentation oder in `goal.md` fest. Markiere fehlende Zielwerte oder Prüfbedingungen als offen und prüfe sie am Ende des Interviews erneut.
 
 Beispiel für einen Datei-Editor: **Eine vorhandene Textdatei im Projekt öffnen → Text ändern und speichern → beim erneuten Öffnen steht die Änderung in derselben Datei → den Ablauf mit einer Testdatei nachvollziehen.**
 
@@ -46,8 +46,8 @@ Beispiel für einen Datei-Editor: **Eine vorhandene Textdatei im Projekt öffnen
 
 - Wo läuft die Anwendung, wer betreibt sie und welche Ressourcen stehen zur Verfügung?
 - Welche Daten und Zugriffe müssen geschützt werden? Welche Fehler sollen sichtbar sein?
-- Welche Prüfungen sichern den wichtigsten Ablauf und welche Checks sollen bei Änderungen laufen?
-- Welcher Gitflow gilt? Als Standard steht klassischer Gitflow mit `develop` für laufende Arbeit und `main` für Releases zur Wahl.
+- Welche Prüfungen sichern den wichtigsten Ablauf und welche Checks sollen bei Änderungen laufen? Prüfe vorhandene Kommandos für Tests, Lint und Typprüfung in Dokumentation, Skripten und CI.
+- Welche Branch- und Commit-Regeln gelten? Nutze die vorhandene Projektpraxis. Falls neue Branches vorgesehen sind, kläre die genaue Basis-Referenz und bei Bedarf das Vorgehen, wenn sie fehlt.
 
 ## 6. Begriffe und Abschluss
 
@@ -55,4 +55,4 @@ Beispiel für einen Datei-Editor: **Eine vorhandene Textdatei im Projekt öffnen
 - Welche Entscheidungen sind bestätigt und welche brauchen vor ihrer Entscheidung noch Informationen?
 - Welche Dateien werden angelegt oder ergänzt? Welche vorhandenen Entscheidungen müssen gegebenenfalls abgelöst werden?
 
-Übernimm Ziel, Kriterien, Grenzen und offene Punkte in `goal.md`, bestätigte Begriffe in `glossary.md` und bestätigte Entscheidungen in einzelne ADRs. Wenn eine Frage in mehreren Interviews fehlt oder regelmäßig unklar ist, schlage eine Änderung an diesem Katalog im Skills-Repo vor. Projektspezifische Antworten verbleiben im jeweiligen Projekt.
+Übernimm Ziel, Kriterien, Grenzen und offene Punkte in die Zieldokumentation, bestätigte Begriffe ins Projektglossar und bestätigte Entscheidungen in einzelne ADRs. Wenn eine Frage in mehreren Interviews fehlt oder regelmäßig unklar ist, schlage eine Änderung an diesem Katalog im Skills-Repo vor. Projektspezifische Antworten verbleiben im jeweiligen Projekt.
